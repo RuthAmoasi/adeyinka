@@ -1,16 +1,56 @@
-# React + Vite
+# Adeyinka – E-commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive e-commerce website developed for Adeyinka, a fashion brand specialising in women's boubou outfits.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Adeyinka provides customers with an online platform to explore different boubou styles, select products and place orders through WhatsApp.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Product Collections:** Browse four signature styles – Tiwa, Bisi, Oge and Zola.
+- **Product Browsing:** Explore available products and their details.
+- **Shopping Cart:** Add and remove items from the shopping cart.
+- **WhatsApp Checkout:** Generate an order message containing selected products and the total amount, which customers can send directly to the business owner.
+- **Responsive Design:** Optimised for mobile, tablet and desktop devices.
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript
+- Vite
+- CSS
+
+## Getting Started
+
+To run the project locally:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/RuthAmoasi/adeyinka.git
+   ```
+
+2. Navigate into the project directory:
+
+   ```bash
+   cd adeyinka
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## Project Status
+
+The core website functionality has been developed. The project is undergoing final content updates and refinements before public launch.
